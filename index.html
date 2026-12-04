@@ -422,7 +422,7 @@ $('#avt').addEventListener('click',function(){if(inp.value===smp[si%smp.length]|
 
 /* ---- живые виджеты: настоящие страницы виджетов с тестовыми событиями ---- */
 (function(){
-var BASE=new URL('./',location.href).href,GI=BASE+'gift-icons/';
+var BASE='https://vladimirphoto.github.io/jonny-chat-tiktok/',GI=BASE+'gift-icons/'; /* виджеты и иконки подарков живут в старом репозитории (sync-public обновляет их там) */
 function g(id){return GI+id+'.webp'}
 var NM=['Aidos','Marina_KZ','Dana','Ерлан','Руслан'];
 function top(v){return NM.map(function(n,i){return{name:n,likes:v[i]}})}
