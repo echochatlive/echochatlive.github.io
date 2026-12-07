@@ -143,7 +143,7 @@ canvas#osc{width:100%;height:110px;display:block;margin-top:22px;border-radius:1
 .lg{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#8b5cf6,#ec4899);display:grid;place-items:center;flex:none}.lg i{display:inline-block;width:3px;border-radius:2px;background:#fff;margin:0 1.5px;height:14px;transform-origin:center;animation:lgb 1.1s ease-in-out infinite}.lg{display:inline-flex;align-items:center;justify-content:center}
 .lg i:nth-child(1){animation-delay:-.9s;height:8px}.lg i:nth-child(2){animation-delay:-.6s;height:14px}.lg i:nth-child(3){animation-delay:-.3s;height:18px}.lg i:nth-child(4){animation-delay:-.75s;height:12px}.lg i:nth-child(5){animation-delay:-.45s;height:7px}
 @keyframes lgb{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1.1)}}@media(prefers-reduced-motion:reduce){.lg i{animation:none}}
-.cta .btn{padding:0 20px;white-space:nowrap}.hg .cta{flex-wrap:nowrap}@media(max-width:620px){.hg .cta{flex-wrap:wrap}}
+.cta .btn{padding:0 20px;white-space:nowrap}.btn.dl-android .ai{width:18px;height:18px;flex:none;fill:#3ddc84}.hg .cta{flex-wrap:wrap}@media(max-width:620px){.hg .cta{flex-wrap:wrap}}
 .chip svg{flex:none}
 /* avatar */
 .avs{margin-top:50px;display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:start}.avl,.avp{min-width:0}
@@ -226,7 +226,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:8px 20px;min-width:0}footer a{mar
 <span class="badge"><b><svg><use href="#i-tt"/></svg><svg><use href="#i-tw"/></svg><svg><use href="#i-kk"/></svg><svg><use href="#i-yt"/></svg></b>4 платформы · 1 лента · 0 хлопот</span>
 <h1>Ваш чат <span class="g">заговорит.</span> На всех платформах сразу.</h1>
 <p class="lead">TikTok, Twitch, Kick и YouTube в одной ленте. Голоса с эмоциями читают сообщения вслух, пока вы ведёте эфир.</p>
-<div class="cta"><a class="btn p" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest/download/EchoChat-LIVE-Setup.exe">Скачать бесплатно</a><a class="btn dl-mac" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest">Скачать для Mac</a><a class="btn" href="#voice">Послушать голос</a></div>
+<div class="cta"><a class="btn p" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest/download/EchoChat-LIVE-Setup.exe">Скачать бесплатно</a><a class="btn dl-mac" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest">Скачать для Mac</a><a class="btn dl-android" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/download/android-v2.1.4/EchoChat-android-2.1.4.apk" rel="noopener"><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 9.2l1.7-2.9a.4.4 0 0 0-.7-.4l-1.7 3a10.3 10.3 0 0 0-8.6 0l-1.7-3a.4.4 0 0 0-.7.4l1.7 2.9A9.4 9.4 0 0 0 3 17h18a9.4 9.4 0 0 0-3.5-7.8zM8.5 14.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>Скачать для Android</a><a class="btn" href="#voice">Послушать голос</a></div>
 <p class="note">Windows и Mac · 3 дня все функции открыты · Lite бесплатно навсегда</p>
 </div>
 <div class="con" id="multi" role="group" aria-label="Демо мультистриминга">
@@ -345,7 +345,7 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:8px 20px;min-width:0}footer a{mar
 <details><summary>Нужен ли интернет для голосов?</summary><p>Да, нейро-голоса работают через интернет. Если синтез не удался, сообщение пропускается, а если на счёте Fish Audio кончились деньги, озвучка сама переключается на Edge.</p></details>
 </div></div></section>
 
-<section class="final"><div class="w"><h2 class="fade">Включите голос. <span class="g">Удивите чат.</span></h2><div class="cta fade"><a class="btn p" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest/download/EchoChat-LIVE-Setup.exe">Скачать для Windows</a><a class="btn dl-mac" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest">Для Mac (M1 и новее)</a></div><img class="fade" src="img/author.webp" alt="Владимир, автор ЭхоЧат LIVE" loading="lazy" style="width:84px;height:84px;border-radius:50%;object-fit:cover;margin:34px auto 0;display:block;border:2px solid var(--line2)"><p class="fade" style="color:var(--mut);max-width:560px;margin:16px auto 0;font-size:15px">Сделано стримером для стримеров. Я Владимир, стример и фотограф из Казахстана. Каждую функцию проверяю на своих эфирах</p></div></section>
+<section class="final"><div class="w"><h2 class="fade">Включите голос. <span class="g">Удивите чат.</span></h2><div class="cta fade"><a class="btn p" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest/download/EchoChat-LIVE-Setup.exe">Скачать для Windows</a><a class="btn dl-mac" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/latest">Для Mac (M1 и новее)</a><a class="btn dl-android" href="https://github.com/vladimirphoto/jonny-chat-tiktok/releases/download/android-v2.1.4/EchoChat-android-2.1.4.apk" rel="noopener"><svg class="ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 9.2l1.7-2.9a.4.4 0 0 0-.7-.4l-1.7 3a10.3 10.3 0 0 0-8.6 0l-1.7-3a.4.4 0 0 0-.7.4l1.7 2.9A9.4 9.4 0 0 0 3 17h18a9.4 9.4 0 0 0-3.5-7.8zM8.5 14.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>Для Android</a></div><img class="fade" src="img/author.webp" alt="Владимир, автор ЭхоЧат LIVE" loading="lazy" style="width:84px;height:84px;border-radius:50%;object-fit:cover;margin:34px auto 0;display:block;border:2px solid var(--line2)"><p class="fade" style="color:var(--mut);max-width:560px;margin:16px auto 0;font-size:15px">Сделано стримером для стримеров. Я Владимир, стример и фотограф из Казахстана. Каждую функцию проверяю на своих эфирах</p></div></section>
 <footer><div class="w"><span>© ЭхоЧат LIVE · Разработано стримером для стримеров</span><span><a href="https://echochatlive.github.io/open/privacy/">Конфиденциальность</a><a href="https://echochatlive.github.io/open/terms/">Условия</a><a href="https://t.me/artavenuekz">Telegram</a><a href="https://www.tiktok.com/@yanejonny">TikTok</a></span></div></footer>
 
 <button class="up" id="up" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
@@ -397,6 +397,11 @@ if(window.speechSynthesis)speechSynthesis.cancel();sample(t).catch(function(){sy
 document.querySelectorAll('.ex button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.ex button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');$('#dm').textContent=b.dataset.m;last=0;go()}});
 
 /* ---- Mac: прямая ссылка на последний .dmg ---- */
+/* ---- Android: прямая ссылка на APK самого свежего релиза android-vX.Y.Z (в статичной ссылке запасная версия) ---- */
+(function(){var L=document.querySelectorAll('.dl-android');if(!L.length||!window.fetch)return;
+fetch('https://api.github.com/repos/vladimirphoto/jonny-chat-tiktok/releases?per_page=30',{headers:{Accept:'application/vnd.github+json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+var r=(j||[]).filter(function(x){return /^android-v\d/.test(x.tag_name)&&!x.draft&&!x.prerelease})[0];if(!r)return;
+var a=(r.assets||[]).filter(function(x){return /\.apk$/i.test(x.name)})[0];if(a)L.forEach(function(l){l.href=a.browser_download_url})}).catch(function(){})})();
 (function(){var L=document.querySelectorAll('.dl-mac');if(!L.length||!window.fetch)return;
 fetch('https://api.github.com/repos/vladimirphoto/jonny-chat-tiktok/releases/latest',{headers:{Accept:'application/vnd.github+json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
 var a=(j.assets||[]).filter(function(x){return /\.dmg$/i.test(x.name)})[0];if(a)L.forEach(function(l){l.href=a.browser_download_url})}).catch(function(){})})();
