@@ -204,6 +204,17 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:8px 20px;min-width:0}footer a{mar
 @media(max-width:620px){.cta{flex-direction:column;align-items:stretch}.cta .btn{width:100%;max-width:100%}}
 /* mobile: таблица Lite/Pro помещается в экран, колонки с галочками видны */
 @media(max-width:620px){.mx{width:100%;min-width:0;table-layout:fixed}.mx th:first-child,.mx td:first-child{text-align:left;width:auto;overflow-wrap:anywhere}.mx th:not(:first-child),.mx td:not(:first-child){width:52px;padding-left:4px;padding-right:4px}.mx th,.mx td{padding:12px 10px;font-size:13px}.mx td:first-child{padding-left:14px}}
+.vsg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}.vsg h2{font-size:clamp(28px,3.8vw,46px)}
+.vsd{display:grid;gap:16px}.vsc,.vsk{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--s1)}
+.vsc{display:grid;gap:12px;box-shadow:0 30px 80px -40px rgba(139,92,246,.6)}
+.vsh{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mut)}.vsh b{color:var(--tx)}
+.vsm{max-width:86%;padding:10px 14px;border-radius:14px 14px 14px 4px;background:var(--s2);font-size:14.5px}.vsm small{display:block;font-size:12px;font-weight:700;color:var(--c)}
+.vsm.ai{justify-self:end;border-radius:14px 14px 4px 14px;background:linear-gradient(135deg,rgba(139,92,246,.28),rgba(236,72,153,.2));border:1px solid rgba(167,139,250,.32)}.vsm.ai small{color:#c4b5fd}
+.vsw{display:flex;gap:3px;align-items:center;height:18px;margin-top:8px}.vsw i{width:3px;height:100%;border-radius:2px;background:var(--grad);transform:scaleY(.4);animation:lgb 1s ease-in-out infinite}.vsw i:nth-child(2n){animation-delay:.2s}.vsw i:nth-child(3n){animation-delay:.45s}
+.vsk{background:linear-gradient(160deg,rgba(139,92,246,.18),rgba(236,72,153,.08)),var(--s1);border-color:rgba(167,139,250,.32)}.vsk h3{font-size:19px;margin-bottom:8px}.vsk p{color:var(--mut);font-size:14.5px}
+.vsk .cta{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}.vsk .btn{height:44px;min-height:44px;padding:0 18px;font-size:14px}.vsk .note{margin-top:12px}
+@media(max-width:980px){.vsg{grid-template-columns:minmax(0,1fr);gap:34px}}
+@media(prefers-reduced-motion:reduce){.vsw i{animation:none}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-tt" viewBox="0 0 24 24"><path fill="#fff" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.3 7.3 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></symbol>
@@ -310,13 +321,24 @@ footer .w>span{display:flex;flex-wrap:wrap;gap:8px 20px;min-width:0}footer a{mar
 <div class="fade"><h2>Включили эфир, подписчики <span class="g">уже знают</span></h2><p class="sub">Один клик, и анонс со ссылками на все платформы летит в ваш Telegram-канал. Пост писать не нужно.</p></div>
 <div class="tgc fade"><img src="img/tg-cover.webp" alt="Обложка анонса: Я в эфире" width="1280" height="720" style="width:100%;height:auto;display:block;border-radius:14px;margin-bottom:14px"><div class="hd"><i>Э</i><div><b>Канал стримера</b><small>анонс эфира</small></div></div><div class="tgm"><p><b>🔴 Я в эфире!</b></p><p>Сегодня играем и читаем чат вместе. Заходите, пока идёт розыгрыш.</p><div class="tgb"><span><svg><use href="#i-tt"/></svg>TikTok</span><span><svg><use href="#i-tw"/></svg>Twitch</span><span><svg><use href="#i-kk"/></svg>Kick</span><span><svg><use href="#i-yt"/></svg>YouTube</span></div></div></div></div></div></section>
 
-<section id="vstreamer" style="padding-top:60px"><div class="w"><span class="pill fade">Pro</span><h2 class="fade" style="margin-top:16px">ИИ-стример. Эфир не молчит, <span class="g">даже когда вы заняты</span></h2><p class="sub fade">Нейросеть отвечает зрителям в чате и сама заводит разговор в тишине. Благодарит за подарки и подписки.</p>
+<section id="vstreamer" style="padding-top:60px"><div class="w"><div class="vsg"><div><span class="pill fade">Pro</span><h2 class="fade" style="margin-top:16px">ИИ-стример. Эфир не молчит, <span class="g">даже когда вы заняты</span></h2><p class="sub fade">Нейросеть отвечает зрителям в чате и сама заводит разговор в тишине. Благодарит за подарки и подписки.</p>
 <ul class="fl fade" style="margin-top:28px">
 <li><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><div><b>Отвечает вслух.</b> Голосом Fish Audio или Edge, как остальной чат.</div></li>
 <li><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span><div><b>Ваш характер.</b> Имя, манеру речи и темы для тишины задаёте сами.</div></li>
 <li><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3z"/></svg></span><div><b>Безопасно.</b> Мат, ссылки, спам, провокации и запретные темы бот не слышит и не произносит.</div></li>
 <li><span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5M20 4v4h-4M20 12a8 8 0 0 1-14 5M4 20v-4h4"/></svg></span><div><b>Не замолкает.</b> Одна нейросеть недоступна, отвечает следующая: Groq и Gemini.</div></li></ul>
-<p class="note fade" style="margin-top:22px">Нужен свой ключ Groq или Gemini. Пауза, лимиты и журнал ответов в программе.</p></div></section>
+<p class="note fade" style="margin-top:22px">Пауза, лимиты и журнал ответов есть в программе.</p></div>
+<div class="vsd fade">
+<div class="vsc"><div class="vsh"><b>ИИ-стример в эфире</b><span>пример диалога</span></div>
+<div class="vsm"><small>Алина</small>Привет! Во что сегодня играем?</div>
+<div class="vsm ai"><small>ИИ-стример</small>Алина, привет! Пока выбираем. Напиши свою любимую игру, обсудим.<div class="vsw" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="vsm"><small>Данияр</small>отправил подарок «Роза»</div>
+<div class="vsm ai"><small>ИИ-стример</small>Данияр, спасибо за розу! Очень приятно.</div></div>
+<div class="vsk"><h3>Нужны свои API-ключи. Можно попробовать бесплатно</h3>
+<p>Для ответов подойдёт ключ Groq или Gemini: у обоих есть бесплатный тариф с лимитами. Голос Edge работает без ключа, для Fish Audio нужен отдельный ключ.</p>
+<div class="cta"><a class="btn p" href="https://console.groq.com/keys" target="_blank" rel="noopener">Получить ключ Groq</a><a class="btn" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Получить ключ Gemini</a></div>
+<p class="note">ИИ-стример входит в Pro. Первые 3 дня все функции открыты бесплатно.</p></div>
+</div></div></div></section>
 
 <section id="news" style="padding:40px 0"><div class="w"><h2 class="fade">Что нового в <span class="g">7.x</span></h2>
 <div class="news fade"><div><span>7.6.7</span><b>Fish Audio без пауз</b><p>Деньги на счёте кончились: озвучка сама переключается на Edge и остаётся на нём, пока вы не пополните счёт.</p></div><div><span>7.6.0</span><b>Голос у каждой платформы</b><p>У Kick и YouTube свой голос чата, как у TikTok и Twitch.</p></div><div><span>7.4.0</span><b>Платформа Kick</b><p>Вход через официальный аккаунт, чат в оверлее и виджетах, озвучка сообщений и подписок.</p></div><div><span>7.3.0</span><b>Подписанные обновления</b><p>Программа ставит только то, что подписано автором.</p></div><div><span>7.2.0</span><b>Цели трёх видов</b><p>По подаркам, лайкам и подпискам: до 5 целей каждого вида.</p></div><div><span>7.1.0</span><b>Общий топ донатов</b><p>Каспи и DonationAlerts в одной ленте с бегущей строкой.</p></div></div></div></section>
